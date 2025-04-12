@@ -1,1 +1,1 @@
-Welcome to the retros wiki!
+Welcome to the retros wiki! This is where I detail things about retros, document it's development, and try to maintain a record of what I'm doing so the next hobbyist can start with a demystified cloud. The more people that are in this, the better.
